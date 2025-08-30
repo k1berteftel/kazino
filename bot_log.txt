@@ -1,0 +1,319 @@
+2025-08-29 18:28:14,217 - INFO - Логгер успешно настроен.
+2025-08-29 18:28:15,120 - INFO - Отправка сообщения: Запуск бота...
+2025-08-29 18:28:15,216 - INFO - Отправка сообщения: Миграции успешно выполнены.
+2025-08-29 18:28:15,216 - INFO - Отправка сообщения: Start polling
+2025-08-29 18:28:15,216 - INFO - Start polling
+2025-08-29 18:28:15,586 - INFO - Run polling for bot @GiftsTrustBot id=8303998382 - 'Trust Gift'
+2025-08-29 18:28:25,350 - INFO - Логгер успешно настроен.
+2025-08-29 18:29:32,549 - INFO - Отправка сообщения: Пользователь с telegram_id 7401249393 уже зарегистрирован
+2025-08-29 18:29:32,675 - INFO - Update id=47995514 is handled. Duration 422 ms by bot id=8303998382
+2025-08-29 18:31:36,962 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-08-29 18:31:37,026 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 18:31:38,045 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 18:31:38,046 - WARNING - Sleep for 1.438981 seconds and try again... (tryings = 1, bot id = 8303998382)
+2025-08-29 18:31:39,502 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 18:31:39,502 - WARNING - Sleep for 1.917535 seconds and try again... (tryings = 2, bot id = 8303998382)
+2025-08-29 18:31:51,710 - INFO - Connection established (tryings = 3, bot id = 8303998382)
+2025-08-29 18:33:42,605 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2025-08-29 18:33:42,606 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 18:33:54,066 - INFO - Connection established (tryings = 1, bot id = 8303998382)
+2025-08-29 18:50:58,678 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0043 секунд
+2025-08-29 18:50:59,785 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 400 Bad Request"
+2025-08-29 18:50:59,788 - INFO - Отправка сообщения: Ошибка API Telegram для канала TrustGiftNews: {"ok":false,"error_code":400,"description":"Bad Request: member list is inaccessible"}
+2025-08-29 18:51:00,034 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 18:51:00,034 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.3556 секунд
+2025-08-29 18:51:00,777 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 18:51:00,783 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7467 секунд
+2025-08-29 18:51:01,533 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0056 секунд
+2025-08-29 18:51:01,768 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0045 секунд
+2025-08-29 18:51:04,726 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0047 секунд
+2025-08-29 18:51:05,540 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 400 Bad Request"
+2025-08-29 18:51:05,542 - INFO - Отправка сообщения: Ошибка API Telegram для канала TrustGiftNews: {"ok":false,"error_code":400,"description":"Bad Request: member list is inaccessible"}
+2025-08-29 18:51:05,584 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 18:51:05,587 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.8608 секунд
+2025-08-29 18:51:06,236 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 18:51:06,238 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.6512 секунд
+2025-08-29 18:51:31,162 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0033 секунд
+2025-08-29 18:51:31,895 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 18:51:31,933 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 400 Bad Request"
+2025-08-29 18:51:31,935 - INFO - Отправка сообщения: Ошибка API Telegram для канала TrustGiftNews: {"ok":false,"error_code":400,"description":"Bad Request: member list is inaccessible"}
+2025-08-29 18:51:31,936 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.7739 секунд
+2025-08-29 18:51:32,710 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 18:51:32,711 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7741 секунд
+2025-08-29 18:51:39,197 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0068 секунд
+2025-08-29 18:51:39,986 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 400 Bad Request"
+2025-08-29 18:51:39,989 - INFO - Отправка сообщения: Ошибка API Telegram для канала TrustGiftNews: {"ok":false,"error_code":400,"description":"Bad Request: member list is inaccessible"}
+2025-08-29 18:51:39,997 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 18:51:40,001 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.8026 секунд
+2025-08-29 18:51:40,785 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 18:51:40,787 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7849 секунд
+2025-08-29 19:05:26,784 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-08-29 19:05:26,807 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 19:05:26,824 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:05:33,737 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0042 секунд
+2025-08-29 19:05:33,891 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0059 секунд
+2025-08-29 19:05:38,106 - INFO - Connection established (tryings = 1, bot id = 8303998382)
+2025-08-29 19:06:18,781 - INFO - Update id=47995515 is not handled. Duration 16 ms by bot id=8303998382
+2025-08-29 19:07:06,889 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0024 секунд
+2025-08-29 19:07:07,566 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:07:07,570 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:07:07,574 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.6837 секунд
+2025-08-29 19:07:08,201 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:07:08,205 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.6290 секунд
+2025-08-29 19:07:13,579 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:07:13,706 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0018 секунд
+2025-08-29 19:07:14,390 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:07:14,404 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:07:14,405 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.6987 секунд
+2025-08-29 19:07:15,022 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:07:15,025 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.6191 секунд
+2025-08-29 19:07:15,230 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0016 секунд
+2025-08-29 19:07:15,508 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0028 секунд
+2025-08-29 19:10:07,466 - INFO - Update id=47995516 is not handled. Duration 16 ms by bot id=8303998382
+2025-08-29 19:10:31,417 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:10:31,552 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 19:44:29,980 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-08-29 19:44:30,052 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 19:44:31,067 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:31,067 - WARNING - Sleep for 1.238564 seconds and try again... (tryings = 1, bot id = 8303998382)
+2025-08-29 19:44:32,317 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:32,317 - WARNING - Sleep for 1.680842 seconds and try again... (tryings = 2, bot id = 8303998382)
+2025-08-29 19:44:34,008 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:34,008 - WARNING - Sleep for 2.255145 seconds and try again... (tryings = 3, bot id = 8303998382)
+2025-08-29 19:44:36,271 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:36,274 - WARNING - Sleep for 2.764534 seconds and try again... (tryings = 4, bot id = 8303998382)
+2025-08-29 19:44:39,052 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:39,054 - WARNING - Sleep for 3.507242 seconds and try again... (tryings = 5, bot id = 8303998382)
+2025-08-29 19:44:42,616 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:42,661 - WARNING - Sleep for 4.467047 seconds and try again... (tryings = 6, bot id = 8303998382)
+2025-08-29 19:44:47,146 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:47,146 - WARNING - Sleep for 5.043820 seconds and try again... (tryings = 7, bot id = 8303998382)
+2025-08-29 19:44:52,201 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:52,202 - WARNING - Sleep for 5.112179 seconds and try again... (tryings = 8, bot id = 8303998382)
+2025-08-29 19:44:57,329 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:44:57,329 - WARNING - Sleep for 4.800673 seconds and try again... (tryings = 9, bot id = 8303998382)
+2025-08-29 19:46:12,609 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2025-08-29 19:46:12,609 - WARNING - Sleep for 4.935892 seconds and try again... (tryings = 10, bot id = 8303998382)
+2025-08-29 19:46:17,552 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:17,553 - WARNING - Sleep for 5.000034 seconds and try again... (tryings = 11, bot id = 8303998382)
+2025-08-29 19:46:22,558 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:22,558 - WARNING - Sleep for 4.988956 seconds and try again... (tryings = 12, bot id = 8303998382)
+2025-08-29 19:46:27,557 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:27,557 - WARNING - Sleep for 5.020262 seconds and try again... (tryings = 13, bot id = 8303998382)
+2025-08-29 19:46:32,592 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:32,592 - WARNING - Sleep for 4.955387 seconds and try again... (tryings = 14, bot id = 8303998382)
+2025-08-29 19:46:37,558 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:37,559 - WARNING - Sleep for 5.004854 seconds and try again... (tryings = 15, bot id = 8303998382)
+2025-08-29 19:46:42,576 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2025-08-29 19:46:42,576 - WARNING - Sleep for 4.960733 seconds and try again... (tryings = 16, bot id = 8303998382)
+2025-08-29 19:46:57,993 - INFO - Connection established (tryings = 17, bot id = 8303998382)
+2025-08-29 19:48:25,672 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-08-29 19:48:25,713 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 19:48:38,823 - INFO - Connection established (tryings = 1, bot id = 8303998382)
+2025-08-29 19:50:45,167 - INFO - Логгер успешно настроен.
+2025-08-29 19:50:51,980 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0025 секунд
+2025-08-29 19:50:53,151 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:50:53,167 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:50:53,170 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.1880 секунд
+2025-08-29 19:50:54,121 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:50:54,122 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.9519 секунд
+2025-08-29 19:50:57,108 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0020 секунд
+2025-08-29 19:50:58,356 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0014 секунд
+2025-08-29 19:51:38,178 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:51:39,958 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0048 секунд
+2025-08-29 19:51:40,790 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:51:40,814 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:51:40,816 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.8568 секунд
+2025-08-29 19:51:41,759 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:51:41,759 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.9436 секунд
+2025-08-29 19:51:44,874 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0023 секунд
+2025-08-29 19:51:45,772 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0032 секунд
+2025-08-29 19:51:59,408 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:51:59,913 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0018 секунд
+2025-08-29 19:52:00,849 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:52:00,853 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:52:00,854 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9405 секунд
+2025-08-29 19:52:01,666 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:52:01,668 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8134 секунд
+2025-08-29 19:52:03,925 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0021 секунд
+2025-08-29 19:52:05,362 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0044 секунд
+2025-08-29 19:52:48,222 - INFO - Update id=47995517 is not handled. Duration 31 ms by bot id=8303998382
+2025-08-29 19:53:08,913 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:53:10,349 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0017 секунд
+2025-08-29 19:53:11,376 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:11,401 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:11,403 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.0543 секунд
+2025-08-29 19:53:12,237 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:53:12,239 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8336 секунд
+2025-08-29 19:53:15,042 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0027 секунд
+2025-08-29 19:53:16,306 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0020 секунд
+2025-08-29 19:53:27,994 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:53:29,325 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0017 секунд
+2025-08-29 19:53:30,166 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:30,207 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:30,213 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.8862 секунд
+2025-08-29 19:53:31,090 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:53:31,090 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8761 секунд
+2025-08-29 19:53:33,766 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0021 секунд
+2025-08-29 19:53:34,764 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0022 секунд
+2025-08-29 19:53:49,038 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:53:50,224 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0017 секунд
+2025-08-29 19:53:51,060 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:51,137 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:53:51,142 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9182 секунд
+2025-08-29 19:53:52,153 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:53:52,154 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 1.0112 секунд
+2025-08-29 19:53:54,666 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0022 секунд
+2025-08-29 19:53:55,603 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0035 секунд
+2025-08-29 19:56:18,605 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0034 секунд
+2025-08-29 19:56:18,756 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7614613261 "HTTP/1.1 200 OK"
+2025-08-29 19:56:18,757 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7614613261 "HTTP/1.1 200 OK"
+2025-08-29 19:56:18,758 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9966 секунд
+2025-08-29 19:56:19,008 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0045 секунд
+2025-08-29 19:56:26,743 - INFO - Отправка сообщения: Попытка крутить рулетку несуществующим пользователем 7614613261
+2025-08-29 19:56:41,387 - INFO - Отправка сообщения: Клиент 7614613261 отключился от веб-сокета
+2025-08-29 19:56:46,828 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0025 секунд
+2025-08-29 19:56:47,078 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0052 секунд
+2025-08-29 19:56:56,517 - INFO - Отправка сообщения: Клиент 7614613261 отключился от веб-сокета
+2025-08-29 19:57:01,602 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7614613261 "HTTP/1.1 200 OK"
+2025-08-29 19:57:01,609 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7614613261 "HTTP/1.1 200 OK"
+2025-08-29 19:57:01,613 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.8145 секунд
+2025-08-29 19:57:05,987 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0055 секунд
+2025-08-29 19:57:06,398 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0026 секунд
+2025-08-29 19:57:23,610 - INFO - Отправка сообщения: Попытка крутить рулетку несуществующим пользователем 7614613261
+2025-08-29 19:57:23,913 - INFO - Отправка сообщения: Клиент 7614613261 отключился от веб-сокета
+2025-08-29 19:57:29,616 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0057 секунд
+2025-08-29 19:57:29,982 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0036 секунд
+2025-08-29 19:57:34,682 - INFO - Отправка сообщения: Клиент 7614613261 отключился от веб-сокета
+2025-08-29 19:57:57,925 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:57:59,722 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0050 секунд
+2025-08-29 19:58:00,915 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:58:00,943 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:58:00,947 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.2252 секунд
+2025-08-29 19:58:01,779 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:58:01,782 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8319 секунд
+2025-08-29 19:58:04,477 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0031 секунд
+2025-08-29 19:58:05,789 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0018 секунд
+2025-08-29 19:58:19,700 - INFO - Отправка сообщения: Функция broadcast_balance_update выполнена за 0.0002 секунд
+2025-08-29 19:58:22,332 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 19:58:23,460 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0021 секунд
+2025-08-29 19:58:24,196 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:58:24,224 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 19:58:24,226 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.7650 секунд
+2025-08-29 19:58:25,128 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 19:58:25,130 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.9040 секунд
+2025-08-29 19:58:26,798 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0027 секунд
+2025-08-29 19:58:27,230 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0070 секунд
+2025-08-29 20:03:05,985 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:03:07,075 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0062 секунд
+2025-08-29 20:03:07,950 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:03:07,990 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:03:07,994 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9179 секунд
+2025-08-29 20:03:08,823 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:03:08,825 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8301 секунд
+2025-08-29 20:03:11,819 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0016 секунд
+2025-08-29 20:03:13,009 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0020 секунд
+2025-08-29 20:03:41,815 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:03:41,915 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:03:49,720 - INFO - Логгер успешно настроен.
+2025-08-29 20:03:57,292 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0072 секунд
+2025-08-29 20:03:58,158 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0059 секунд
+2025-08-29 20:04:12,573 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:04:13,149 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0122 секунд
+2025-08-29 20:04:14,231 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:04:14,234 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:04:14,237 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.0877 секунд
+2025-08-29 20:04:14,952 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:04:14,954 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7159 секунд
+2025-08-29 20:04:16,011 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0032 секунд
+2025-08-29 20:04:16,364 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0028 секунд
+2025-08-29 20:07:07,828 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:07:17,586 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0054 секунд
+2025-08-29 20:07:18,111 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0052 секунд
+2025-08-29 20:13:02,933 - INFO - Отправка сообщения: Пользователь 1866779489 (sklkdg) успешно зарегистрирован
+2025-08-29 20:13:03,180 - INFO - Update id=47995518 is handled. Duration 906 ms by bot id=8303998382
+2025-08-29 20:13:40,695 - INFO - Update id=47995519 is not handled. Duration 0 ms by bot id=8303998382
+2025-08-29 20:13:54,163 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:13:54,280 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:19:20,822 - INFO - Логгер успешно настроен.
+2025-08-29 20:19:24,875 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0016 секунд
+2025-08-29 20:19:25,842 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:19:25,937 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:19:25,940 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.0635 секунд
+2025-08-29 20:19:26,832 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:19:26,836 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.8939 секунд
+2025-08-29 20:19:27,747 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0017 секунд
+2025-08-29 20:19:28,191 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0043 секунд
+2025-08-29 20:29:16,060 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:29:16,173 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:29:21,745 - INFO - Логгер успешно настроен.
+2025-08-29 20:29:32,639 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0044 секунд
+2025-08-29 20:29:33,384 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0028 секунд
+2025-08-29 20:29:34,981 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:29:36,252 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0054 секунд
+2025-08-29 20:29:37,693 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:29:37,875 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:29:37,878 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.6250 секунд
+2025-08-29 20:29:38,926 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:29:38,929 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 1.0498 секунд
+2025-08-29 20:29:40,739 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0036 секунд
+2025-08-29 20:29:42,686 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0845 секунд
+2025-08-29 20:29:45,929 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:29:47,981 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0031 секунд
+2025-08-29 20:29:48,793 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:29:49,474 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:29:49,475 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 1.4926 секунд
+2025-08-29 20:29:50,561 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:29:50,562 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 1.0864 секунд
+2025-08-29 20:29:50,669 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0028 секунд
+2025-08-29 20:29:51,010 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0025 секунд
+2025-08-29 20:30:02,087 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:30:02,099 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0056 секунд
+2025-08-29 20:30:03,069 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:30:03,090 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:30:03,094 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9929 секунд
+2025-08-29 20:30:05,085 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:30:05,086 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 1.9928 секунд
+2025-08-29 20:30:05,905 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0022 секунд
+2025-08-29 20:30:06,329 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0017 секунд
+2025-08-29 20:32:20,812 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:32:22,505 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0044 секунд
+2025-08-29 20:32:23,399 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:32:23,413 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:32:23,414 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9081 секунд
+2025-08-29 20:32:24,168 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:32:24,170 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7559 секунд
+2025-08-29 20:32:25,182 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0014 секунд
+2025-08-29 20:32:25,615 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0025 секунд
+2025-08-29 20:32:32,844 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:32:33,258 - INFO - Отправка сообщения: Функция get_user_data выполнена за 0.0067 секунд
+2025-08-29 20:32:34,078 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustStarsChat&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:32:34,182 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getChatMember?chat_id=@TrustGiftNews&user_id=7401249393 "HTTP/1.1 200 OK"
+2025-08-29 20:32:34,184 - INFO - Отправка сообщения: Функция check_user_subscription выполнена за 0.9254 секунд
+2025-08-29 20:32:34,905 - INFO - HTTP Request: GET https://api.telegram.org/bot8303998382:AAFlYkS8EOVTStL49XG3JPB_8-awAKDkRRk/getFile?file_id=AgACAgIAAxUAAWiTnxcTweirwxk7O9vKvgi8IZg-AAI18DEbKix5Sr0xo3Kel6qhAQADAgADYwADNgQ "HTTP/1.1 200 OK"
+2025-08-29 20:32:34,908 - INFO - Отправка сообщения: Функция get_user_avatar_url выполнена за 0.7229 секунд
+2025-08-29 20:32:35,830 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0016 секунд
+2025-08-29 20:32:36,168 - INFO - Отправка сообщения: Функция get_user_balance выполнена за 0.0017 секунд
+2025-08-29 20:40:45,742 - INFO - Polling stopped
+2025-08-29 20:40:45,757 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-08-29 20:40:45,758 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 20:40:46,066 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:40:46,066 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:40:46,074 - INFO - Polling stopped for bot @GiftsTrustBot id=8303998382 - 'Trust Gift'
+2025-08-29 20:40:51,439 - INFO - Логгер успешно настроен.
+2025-08-29 20:40:52,063 - INFO - Отправка сообщения: Запуск бота...
+2025-08-29 20:40:52,107 - INFO - Отправка сообщения: Миграции успешно выполнены.
+2025-08-29 20:40:52,108 - INFO - Отправка сообщения: Start polling
+2025-08-29 20:40:52,108 - INFO - Start polling
+2025-08-29 20:40:52,732 - INFO - Run polling for bot @GiftsTrustBot id=8303998382 - 'Trust Gift'
+2025-08-29 20:40:57,328 - INFO - Update id=47995520 is handled. Duration 891 ms by bot id=8303998382
+2025-08-29 20:41:21,337 - INFO - Update id=47995521 is handled. Duration 766 ms by bot id=8303998382
+2025-08-29 20:41:24,423 - INFO - Update id=47995522 is handled. Duration 532 ms by bot id=8303998382
+2025-08-29 20:41:41,402 - INFO - Polling stopped
+2025-08-29 20:41:41,404 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-08-29 20:41:41,404 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8303998382)
+2025-08-29 20:41:41,670 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:41:41,670 - INFO - Отправка сообщения: Пул соединений успешно закрыт
+2025-08-29 20:41:41,671 - INFO - Polling stopped for bot @GiftsTrustBot id=8303998382 - 'Trust Gift'
+2025-08-29 20:41:43,147 - INFO - Отправка сообщения: Клиент 7401249393 отключился от веб-сокета
+2025-08-29 20:41:43,263 - INFO - Отправка сообщения: Пул соединений успешно закрыт

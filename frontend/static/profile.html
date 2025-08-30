@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Рулетка | Telegram Mini App</title>
+    <meta name="description" content="Весёлая рулетка в Telegram Mini App. Крути колесо и получай призы!">
+    <meta name="keywords" content="рулетка, telegram mini app, призы, игра">
+    <meta name="author" content="Фермент">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Рулетка | Telegram Mini App">
+    <meta property="og:description" content="Крути колесо и получай призы прямо в Telegram!">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <!-- Стили -->
+    <link rel="stylesheet" href="/static/styles.css?v=476219871398742">
+</head>
+<body>
+
+
+    <header class="header">
+        <div class="profile">
+            <img id="profile-avatar" src="/static/image/default-avatar.png" alt="Аватар" class="avatar">
+            <span id="profile-name" class="name">Загрузка...</span>
+        </div>
+        <div class="balances">
+            <button class="add-btn">+</button>
+            <div class="balance">
+                <img src="/static/image/star.png" alt="⭐">
+                <span id="balance-stars">0</span>
+            </div>
+            <div class="balance">
+                <img src="/static/image/ticket.png" alt="🎟">
+                <span id="balance-tickets">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="modal" class="modal">
+                <div class="modal-content">
+                    <h1>Присоединяйтесь <br>к сообществу </h1>
+                    <p>будте в курсе важных<br>обновлений и новостей.</p>
+
+                    <button class="join-btn" id="join-telegram">
+                        <img src="/static/image/modal_windows.png" alt="Telegram">
+                    </button>
+                    <button class="join-btn" id="join-grop">
+                        <img src="/static/image/modal_windows1.png" alt="Telegram1">
+                    </button>
+
+                    <button class="proverka-btn" id="proverka-btn">Проверить подписку</button>
+                </div>
+            </div>
+
+
+            <div class="info-container">
+                <img id="ava" src="/static/image/default-avatar.png" alt="Аватар" class="info">
+
+                <div class="user-info">
+                    <span id="username" class="info">Загрузка...</span>
+                    <span id="user-id" class="info">USER ID: Загрузка...</span>
+                </div>
+
+            </div>
+
+            <div class="navigation_menu">
+                <div id="inventory-bth">
+                    <img src="/static/icons/inventory.png" alt="Инвентарь">
+                    <span>Инвентарь</span>
+                </div>
+                <div id="history-bth">
+                    <img src="/static/icons/history.png" alt="История">
+                    <span>История</span>
+                </div>
+                <div id="promo-bth">
+                    <img src="/static/icons/promo.png" alt="Промокод">
+                    <span>Активация промокода</span>
+                </div>
+                <div id="admin-bth" class="hidden" >
+                    <img src="/static/icons/admin.png" alt="Админка">
+                    <span>Админ панель</span>
+                </div>
+            </div>
+
+            <div class="Wallet">
+
+                <div id="buy_stars" class="wallet-item">
+                    <span>Купить звёзды</span>
+                </div>
+                <div id="Our_channel" class="wallet-item">
+                    <span>Наш канал</span>
+                </div>
+                <div id="Top_up_balance" class="wallet-item">
+                    <span>Пополнить баланс</span>
+                </div>
+                <div id="Out_stars" class="wallet-item">
+                    <span>Вывести звёзды</span>
+                </div>
+            </div>
+
+            <div id="inventory" class="menu">
+                <div class="inventory-items">
+
+                </div>
+                
+            </div>
+
+            <div id="histore" class="menu">
+                <div class="history-items">
+
+                </div>
+                
+            </div>
+
+            <div id="promocode" class="promocode">
+                <div class="promocode-container">
+                    <h1>Введите промокод</h1>
+                    <div class="input-wrapper">
+                    <input type="text" placeholder="Например: BONUS2024" id="promo-input">
+                    <img src="/static/icons/promo.png" alt="Промокод">
+                    </div>
+                    <button class="apply-promocode">Применить</button>
+                    <p class="promo-info">Промокод даёт Звезды или Тикеты 💎</p>
+                </div>
+            </div>
+
+            <div id="buy-stars-modal" class="buy-stars-modal">
+                <div class="buy-stars-container">
+                    <h1>Купить звёзды</h1>
+                    <div class="buy-stars-input-wrapper">
+                        <input type="tel" inputmode="numeric" placeholder="Введите количество звёзд" id="buy-stars-input" min="1" step="1">
+                        <img src="/static/image/stars_hb.png" alt="stars" class="buy-stars-icon">
+                    </div>
+                    <button class="buy-stars-button">Оплатить</button>
+                    <p class="buy-stars-info">Ваш вклад помогает развивать проект ⭐</p>
+                </div>
+            </div>
+
+            <div id="withdraw-stars-modal" class="withdraw-stars-modal">
+                <div class="withdraw-stars-container">
+                    <h1>Вывести звёзды</h1>
+                    <div class="withdraw-stars-input-wrapper">
+                        <input type="tel" inputmode="numeric" placeholder="Введите количество звёзд для вывода" id="withdraw-stars-input" min="50" step="1">
+                        <img src="/static/image/stars_hb.png" alt="stars" class="withdraw-stars-icon">
+                    </div>
+                    <button class="withdraw-stars-button">Вывести</button>
+                    <p class="withdraw-stars-info">Вывод звезд уменьшит ваш баланс и переведет их на обработку ⭐</p>
+                </div>
+            </div>
+
+
+
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <a href="friends.html?v=1235237978" class="footer-item">
+            <img src="/static/icons/friends.png?v=1235237978" alt="Друзья">
+            <span>Друзья</span>
+        </a>
+        <a href="index.html?v=1235237978" class="footer-item">
+            <img src="/static/icons/roulette.png?v=1235237978" alt="Рулетки">
+            <span>Рулетки</span>
+        </a>
+        <a href="spin.html?v=1235237978" class="footer-item">
+            <img src="/static/icons/spin.png?v=1235237978" alt="Спин">
+            <span>Спин</span>
+        </a>
+        <a href="task.html?v=1235237978" class="footer-item">
+            <img src="/static/icons/task.png?v=1235237978" alt="Задания">
+            <span>Задания</span>
+        </a>
+        <a href="profile.html?v=1235237978" class="footer-item">
+            <img src="/static/icons/profile.png?v=1235237978" alt="Профиль">
+            <span>Профиль</span>
+        </a>
+    </footer>
+
+    </div>
+    <!-- Скрипты -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="/static/script.js?v=476219871398742"></script>
+</body>
+</html>
