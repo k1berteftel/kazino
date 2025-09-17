@@ -283,8 +283,9 @@ class BroadcastStates(StatesGroup):
 # ===============================
 # АДМИН-ПАНЕЛЬ
 # ===============================
-@router.message(F.text.startswith("/admpanel"))
-async def start_admin(message: Message):
+@dp.message(F.text.startswith("/admpanel"))
+async def start_admin(message: Message, state: FSMContext):
+    await state.clear()
     user_id = message.from_user.id if message.from_user else None
     if not user_id:
         await message.answer("❌ Не удалось определить пользователя.")

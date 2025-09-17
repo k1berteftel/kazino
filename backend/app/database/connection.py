@@ -11,7 +11,7 @@ password_casino = os.getenv("PASSWORD_CASINO")
 # Конфиг подключения к БД
 db_config = {
     "host": "localhost",
-    "user": "root",
+    "user": "admin",
     "password": password_casino,
     "database": "casino",
 }
