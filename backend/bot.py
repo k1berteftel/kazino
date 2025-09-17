@@ -30,6 +30,7 @@ password_casino = os.getenv("PASSWORD_CASINO")
 API_URL = "http://localhost:8000"
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_IDS = list(map(int, os.getenv('ADMIN_IDS').split(',')))
 if BOT_TOKEN is None:
     raise ValueError("Переменная окружения BOT_TOKEN не установлена.")
 
@@ -82,10 +83,10 @@ async def register_user(message: types.Message):
             # Регистрируем нового пользователя
             cur.execute(
                 """
-                INSERT INTO users (telegram_id, username, first_name, photo_file_id)
-                VALUES (%s, %s, %s, %s)
+                INSERT INTO users (telegram_id, username, first_name, photo_file_id, is_admin)
+                VALUES (%s, %s, %s, %s, %s)
                 """,
-                (telegram_id, username, first_name, photo_file_id)
+                (telegram_id, username, first_name, photo_file_id, telegram_id in ADMIN_IDS)
             )
             conn.commit()
             await log_message(f"Пользователь {telegram_id} ({username}) успешно зарегистрирован")
